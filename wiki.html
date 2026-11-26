@@ -589,9 +589,9 @@
         <ul class="side-menu">
           <li><a href="javascript:void(0)" onclick="ativarAba('tab-personagens', 0)">👥 Todos os Personagens</a></li>
           <li><a href="javascript:void(0)" onclick="ativarAba('tab-foryou', 1)">🔥 Feed For You</a></li>
-          <li><a href="comunidades.html">💬 Comunidades</a></li>
-          <li><a href="criar.html">➕ Criar seu perfil</a></li>
-          <li><a href="editar.html">✏️ Editar perfis</a></li>
+          <li><a href="comunidades.html"> Comunidades</a></li>
+          <li><a href="criar.html"> Criar seu perfil</a></li>
+          <li><a href="editar.html"> Editar perfis</a></li>
         </ul>
       </div>
 
@@ -654,14 +654,14 @@
               <select id="fySelectAutor" class="retro-select" style="flex: 1.1;">
                 <option value="">Postar como...</option>
               </select>
-              <input type="text" id="fyPostImg" class="retro-input" placeholder="🎬/🖼️ URL de foto ou vídeo (YouTube, MP4...)" style="flex: 1.7;">
+              <input type="text" id="fyPostImg" class="retro-input" placeholder="/ URL de foto ou vídeo (YouTube, MP4...)" style="flex: 1.7;">
               <button type="button" class="btn-orkut" onclick="criarPostForYou()">Publicar</button>
             </div>
           </div>
 
           <!-- PESQUISA DE POSTS POR NOME DE QUEM POSTOU -->
           <div class="fy-search-bar">
-            <span style="font-weight: bold; color: #983b8c;">🔍 Filtrar posts por autor:</span>
+            <span style="font-weight: bold; color: #983b8c;"> Filtrar posts por autor:</span>
             <input type="text" id="fySearchAuthor" class="retro-input" placeholder="Digite o nome de quem postou..." oninput="filtrarForYouPorAutor()">
             <button type="button" class="btn-orkut" onclick="limparFiltroForYou()">Limpar</button>
           </div>
@@ -686,7 +686,7 @@
       <!-- ASSUNTOS DO MOMENTO (TWITTER TRENDING TOPICS) -->
       <div class="box">
         <div class="box-header">
-          <span>📈 Assuntos do Momento</span>
+          <span> Assuntos do Momento</span>
           <span style="font-size: 9px; font-weight: normal;">Top Reações</span>
         </div>
         <ul class="trending-list" id="trendingList">
@@ -736,18 +736,18 @@
     // 🎨 SEUS 12 EMOJIS PERSONALIZADOS (Troque os links abaixo!)
     // ========================================================
     const CUSTOM_EMOJIS = [
-      { code: ':uma1:',  nome: 'Emoji 1',  url: 'https://cdn-icons-png.flaticon.com/64/742/742751.png' },
-      { code: ':uma2:',  nome: 'Emoji 2',  url: 'https://cdn-icons-png.flaticon.com/64/742/742752.png' },
-      { code: ':uma3:',  nome: 'Emoji 3',  url: 'https://cdn-icons-png.flaticon.com/64/742/742920.png' },
-      { code: ':uma4:',  nome: 'Emoji 4',  url: 'https://cdn-icons-png.flaticon.com/64/742/742760.png' },
-      { code: ':uma5:',  nome: 'Emoji 5',  url: 'https://cdn-icons-png.flaticon.com/64/742/742822.png' },
-      { code: ':uma6:',  nome: 'Emoji 6',  url: 'https://cdn-icons-png.flaticon.com/64/742/742923.png' },
-      { code: ':uma7:',  nome: 'Emoji 7',  url: 'https://cdn-icons-png.flaticon.com/64/742/742745.png' },
-      { code: ':uma8:',  nome: 'Emoji 8',  url: 'https://cdn-icons-png.flaticon.com/64/742/742874.png' },
-      { code: ':uma9:',  nome: 'Emoji 9',  url: 'https://cdn-icons-png.flaticon.com/64/742/742774.png' },
-      { code: ':uma10:', nome: 'Emoji 10', url: 'https://cdn-icons-png.flaticon.com/64/742/742914.png' },
-      { code: ':uma11:', nome: 'Emoji 11', url: 'https://cdn-icons-png.flaticon.com/64/742/742802.png' },
-      { code: ':uma12:', nome: 'Emoji 12', url: 'https://cdn-icons-png.flaticon.com/64/742/742785.png' }
+      { code: ':uma1:',  nome: 'Emoji 1',  url: 'https://i.pinimg.com/736x/e0/53/8d/e0538d896b41e00945fc55af84305215.jpg' },
+      { code: ':uma2:',  nome: 'Emoji 2',  url: 'https://i.pinimg.com/736x/42/0a/a0/420aa07a2689758470649ffef73d74cc.jpg' },
+      { code: ':uma3:',  nome: 'Emoji 3',  url: 'https://i.pinimg.com/736x/89/12/81/8912813f271368cb2a1d814bf212190c.jpg' },
+      { code: ':uma4:',  nome: 'Emoji 4',  url: 'https://i.pinimg.com/736x/6e/90/b5/6e90b5901a769e9b30121e597fdbb18f.jpg' },
+      { code: ':uma5:',  nome: 'Emoji 5',  url: 'https://i.pinimg.com/736x/a3/c2/ed/a3c2ed6b37f1779122313508bbba5abd.jpg' },
+      { code: ':uma6:',  nome: 'Emoji 6',  url: 'https://i.pinimg.com/736x/ea/7c/45/ea7c45a671b11632622c4dff0f522961.jpg' },
+      { code: ':uma7:',  nome: 'Emoji 7',  url: 'https://i.pinimg.com/736x/56/36/ff/5636ffb3bc0644f6693a9ddd0d4ed42c.jpg' },
+      { code: ':uma8:',  nome: 'Emoji 8',  url: 'https://i.pinimg.com/736x/75/cf/82/75cf82de7e02e0643dd88b1ecc5b9d07.jpg' },
+      { code: ':uma9:',  nome: 'Emoji 9',  url: 'https://i.pinimg.com/736x/18/b0/3c/18b03cdcfe90435a8d7ac6d5519a2002.jpg' },
+      { code: ':uma10:', nome: 'Emoji 10', url: 'https://i.pinimg.com/736x/d1/39/80/d13980b9209ee4e69d88c8dcf7666b67.jpg' },
+      { code: ':uma11:', nome: 'Emoji 11', url: 'https://i.pinimg.com/736x/18/1f/01/181f01c26f9851dfb7d416b7807fc250.jpg' },
+      { code: ':uma12:', nome: 'Emoji 12', url: 'https://i.pinimg.com/736x/19/a9/db/19a9dba7e964a30a2848520d7a95f48f.jpg' }
     ];
 
     let todosPersonagens = [];
